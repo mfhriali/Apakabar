@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Apakabar</string>
+    <string name="welcome_subtitle">Pesan pribadi, grup, status, dan panggilan terhubung real-time dengan aman.</string>
+    <string name="sign_in_google">Masuk dengan Google</string>
+    <string name="tab_chats">Chat</string>
+    <string name="tab_updates">Pembaruan</string>
+    <string name="tab_calls">Panggilan</string>
+    <string name="search_chats_hint">Cari obrolan atau pesan...</string>
+    <string name="type_message_hint">Ketik pesan...</string>
+    <string name="empty_chats_title">Belum ada obrolan</string>
+    <string name="empty_chats_desc">Mulai obrolan baru, buat grup, atau tulis catatan pribadi Anda.</string>
+</resources>

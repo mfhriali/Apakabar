@@ -1,0 +1,6 @@
+{
+  "name": "Apakabar",
+  "description": "Aplikasi chat real-time bergaya WhatsApp untuk bertukar pesan, status, dan panggilan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
